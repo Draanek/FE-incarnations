@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T15:54:49+01:00",
+ "maj": "2026-12-05T16:09:41+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -373,7 +373,7 @@
   {
    "nom": "Ultand",
    "portrait": "portraits/ultand.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
