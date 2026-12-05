@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T16:09:41+01:00",
+ "maj": "2026-12-05T16:38:34+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -103,8 +103,8 @@
   {
    "nom": "Esmeralda",
    "portrait": "portraits/esmeralda.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "Vaarpen"
   },
   {
    "nom": "Fabio",
@@ -449,6 +449,12 @@
    "perso": "Lilian",
    "mort": false,
    "portrait": "portraits/lilian.webp"
+  },
+  "vaarpen": {
+   "pseudo": "Vaarpen",
+   "perso": "Esmeralda",
+   "mort": false,
+   "portrait": "portraits/esmeralda.webp"
   }
  }
 }
