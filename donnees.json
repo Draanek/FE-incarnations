@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T21:47:38+01:00",
+ "maj": "2026-12-05T22:15:55+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -259,8 +259,8 @@
   {
    "nom": "Noctula",
    "portrait": "portraits/noctula.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "mots_maux"
   },
   {
    "nom": "Nuzzuo",
@@ -467,6 +467,12 @@
    "perso": "Ultand",
    "mort": false,
    "portrait": "portraits/ultand.webp"
+  },
+  "mots_maux": {
+   "pseudo": "mots_maux",
+   "perso": "Noctula",
+   "mort": false,
+   "portrait": "portraits/noctula.webp"
   }
  }
 }
