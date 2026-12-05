@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T21:47:03+01:00",
+ "maj": "2026-12-05T21:47:13+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -235,7 +235,7 @@
   {
    "nom": "Mu",
    "portrait": "portraits/mu.webp",
-   "statut": "incarne",
+   "statut": "mort",
    "viewer": "Luinil_lunelys"
   },
   {
@@ -399,7 +399,7 @@
   "luinil_lunelys": {
    "pseudo": "Luinil_lunelys",
    "perso": "Mu",
-   "mort": false,
+   "mort": true,
    "portrait": "portraits/mu.webp"
   },
   "celine_bucky": {
