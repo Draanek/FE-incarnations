@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T23:26:21+01:00",
+ "maj": "2026-12-05T23:27:13+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -355,8 +355,8 @@
   {
    "nom": "Tialla",
    "portrait": "portraits/tialla.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "Hakayami"
   },
   {
    "nom": "Tobias",
@@ -473,6 +473,12 @@
    "perso": "Noctula",
    "mort": false,
    "portrait": "portraits/noctula.webp"
+  },
+  "hakayami": {
+   "pseudo": "Hakayami",
+   "perso": "Tialla",
+   "mort": false,
+   "portrait": "portraits/tialla.webp"
   }
  }
 }
