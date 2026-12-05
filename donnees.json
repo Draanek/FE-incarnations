@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T19:57:00+01:00",
+ "maj": "2026-12-05T20:00:06+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -373,8 +373,8 @@
   {
    "nom": "Ultand",
    "portrait": "portraits/ultand.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "Ange_agent"
   },
   {
    "nom": "Ursula",
@@ -461,6 +461,12 @@
    "perso": "Alexandra",
    "mort": false,
    "portrait": "portraits/alexandra.webp"
+  },
+  "ange_agent": {
+   "pseudo": "Ange_agent",
+   "perso": "Ultand",
+   "mort": false,
+   "portrait": "portraits/ultand.webp"
   }
  }
 }
