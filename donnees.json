@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T17:46:45+01:00",
+ "maj": "2026-12-05T17:48:03+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -259,7 +259,7 @@
   {
    "nom": "Noctula",
    "portrait": "portraits/noctula.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
