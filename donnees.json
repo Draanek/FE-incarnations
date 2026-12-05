@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T15:51:45+01:00",
+ "maj": "2026-12-05T15:51:56+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -199,7 +199,7 @@
   {
    "nom": "Lilian",
    "portrait": "portraits/lilian.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
