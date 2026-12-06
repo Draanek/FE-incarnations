@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T18:29:53+01:00",
+ "maj": "2026-12-06T18:30:09+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -115,8 +115,8 @@
   {
    "nom": "Fianna",
    "portrait": "portraits/fianna.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "mort",
+   "viewer": "FlorianPsy"
   },
   {
    "nom": "Gaitz",
@@ -485,6 +485,12 @@
    "perso": "Sofia",
    "mort": false,
    "portrait": "portraits/sofia.webp"
+  },
+  "florianpsy": {
+   "pseudo": "FlorianPsy",
+   "perso": "Fianna",
+   "mort": true,
+   "portrait": "portraits/fianna.webp"
   }
  }
 }
