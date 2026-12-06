@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T17:35:15+01:00",
+ "maj": "2026-12-06T17:37:00+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -331,8 +331,8 @@
   {
    "nom": "Sofia",
    "portrait": "portraits/sofia.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "les_fantasy_du_crochet"
   },
   {
    "nom": "Tahonia",
@@ -479,6 +479,12 @@
    "perso": "Tialla",
    "mort": false,
    "portrait": "portraits/tialla.webp"
+  },
+  "les_fantasy_du_crochet": {
+   "pseudo": "les_fantasy_du_crochet",
+   "perso": "Sofia",
+   "mort": false,
+   "portrait": "portraits/sofia.webp"
   }
  }
 }
