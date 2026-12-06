@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T23:27:13+01:00",
+ "maj": "2026-12-06T16:20:49+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "badges_actifs": true,
@@ -211,7 +211,7 @@
   {
    "nom": "Ludia",
    "portrait": "portraits/ludia.webp",
-   "statut": "libre",
+   "statut": "mort",
    "viewer": null
   },
   {
