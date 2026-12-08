@@ -58,6 +58,8 @@
     box-shadow: 5px 4px 0 var(--violet);
     transform: skewX(-12deg);
   }
+  .etiquette.partie { background: var(--or); box-shadow: 5px 4px 0 var(--bleu); }
+  .etiquette.partie[hidden] { display: none; }
   .intro { margin: 18px 0 0; max-width: 760px; font-size: 18px; }
   .intro strong { color: #fff; }
   .slogan { margin: 34px 0 0; text-align: center; }
@@ -280,6 +282,7 @@
   <header>
     <h1>Choisis ton Perso</h1><br>
     <span class="etiquette">Fire Emblem : Fortune's Weave · mort définitive</span>
+    <span class="etiquette partie" id="partie" hidden></span>
     <p class="intro">Sur mon stream, chaque <strong>Draaminou</strong> peut <strong>Incarner</strong> un personnage
       de FE. Je joue avec la <strong>mort Définitive</strong>, donc ça rajoute de la tension !</p>
     <div class="slogan">
@@ -324,7 +327,7 @@
   </section>
 
   <section aria-labelledby="titre-liste">
-    <h2 id="titre-liste">Les personnages</h2>
+    <h2 id="titre-liste">Les personnages<span id="partie-liste"></span></h2>
     <div class="barre">
       <div class="compteurs" id="compteurs">Chargement…</div>
       <div class="filtres" role="group" aria-label="Afficher">
@@ -422,6 +425,12 @@
     if (etat.filtre === "recrutes") liste.sort((a, b) => ORDRE[a.statut] - ORDRE[b.statut]);
     grille.replaceChildren(...liste.map(p => carte(p, d.prefixe)));
     if (!liste.length) grille.innerHTML = '<div class="vide">' + (q ? VIDE.tous : VIDE[etat.filtre]) + "</div>";
+
+    // Partie en cours (profil choisi dans le Mémorial)
+    const badge = document.getElementById("partie");
+    badge.textContent = d.partie ? "Partie en cours : " + d.partie : "";
+    badge.hidden = !d.partie;
+    document.getElementById("partie-liste").textContent = d.partie ? " · partie de " + d.partie : "";
 
     const n = s => d.personnages.filter(p => p.statut === s).length;
     document.getElementById("compteurs").innerHTML =
