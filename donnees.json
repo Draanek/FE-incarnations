@@ -1,14 +1,15 @@
 {
- "maj": "2026-12-06T18:30:09+01:00",
+ "maj": "2026-12-09T00:41:27+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
+ "mode_tchat": "fe",
  "badges_actifs": true,
  "personnages": [
   {
    "nom": "Alexandra",
    "portrait": "portraits/alexandra.webp",
-   "statut": "incarne",
-   "viewer": "Nyounek0"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Anatolia",
@@ -49,8 +50,8 @@
   {
    "nom": "Buccar",
    "portrait": "portraits/buccar.webp",
-   "statut": "incarne",
-   "viewer": "Yoshiland24"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Cai",
@@ -61,8 +62,8 @@
   {
    "nom": "Catania",
    "portrait": "portraits/catania.webp",
-   "statut": "incarne",
-   "viewer": "Josindar"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Centurio",
@@ -85,7 +86,7 @@
   {
    "nom": "Dante",
    "portrait": "portraits/dante.webp",
-   "statut": "mort",
+   "statut": "absent",
    "viewer": null
   },
   {
@@ -103,8 +104,8 @@
   {
    "nom": "Esmeralda",
    "portrait": "portraits/esmeralda.webp",
-   "statut": "incarne",
-   "viewer": "Vaarpen"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Fabio",
@@ -115,8 +116,8 @@
   {
    "nom": "Fianna",
    "portrait": "portraits/fianna.webp",
-   "statut": "mort",
-   "viewer": "FlorianPsy"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Gaitz",
@@ -157,14 +158,14 @@
   {
    "nom": "Io",
    "portrait": "portraits/io.webp",
-   "statut": "incarne",
-   "viewer": "Mymyl"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Jasmine",
    "portrait": "portraits/jasmine.webp",
-   "statut": "incarne",
-   "viewer": "Papy_Canette"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Jester",
@@ -199,8 +200,8 @@
   {
    "nom": "Lilian",
    "portrait": "portraits/lilian.webp",
-   "statut": "incarne",
-   "viewer": "illomega"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Loretta",
@@ -211,7 +212,7 @@
   {
    "nom": "Ludia",
    "portrait": "portraits/ludia.webp",
-   "statut": "mort",
+   "statut": "absent",
    "viewer": null
   },
   {
@@ -229,14 +230,14 @@
   {
    "nom": "Mikaela",
    "portrait": "portraits/mikaela.webp",
-   "statut": "incarne",
-   "viewer": "darkmika04"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Mu",
    "portrait": "portraits/mu.webp",
-   "statut": "mort",
-   "viewer": "Luinil_lunelys"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Nathan",
@@ -259,26 +260,26 @@
   {
    "nom": "Noctula",
    "portrait": "portraits/noctula.webp",
-   "statut": "incarne",
-   "viewer": "mots_maux"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Nuzzuo",
    "portrait": "portraits/nuzzuo.webp",
-   "statut": "libre",
+   "statut": "absent",
    "viewer": null
   },
   {
    "nom": "Nydine",
    "portrait": "portraits/nydine.webp",
-   "statut": "mort",
+   "statut": "absent",
    "viewer": null
   },
   {
    "nom": "Olympia",
    "portrait": "portraits/olympia.webp",
-   "statut": "mort",
-   "viewer": "Hresvelg_Endless"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Orchel",
@@ -319,8 +320,8 @@
   {
    "nom": "Sirocco",
    "portrait": "portraits/sirocco.webp",
-   "statut": "incarne",
-   "viewer": "celine_bucky"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Smyrnos",
@@ -331,8 +332,8 @@
   {
    "nom": "Sofia",
    "portrait": "portraits/sofia.webp",
-   "statut": "incarne",
-   "viewer": "les_fantasy_du_crochet"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Tahonia",
@@ -355,8 +356,8 @@
   {
    "nom": "Tialla",
    "portrait": "portraits/tialla.webp",
-   "statut": "incarne",
-   "viewer": "Hakayami"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Tobias",
@@ -373,8 +374,8 @@
   {
    "nom": "Ultand",
    "portrait": "portraits/ultand.webp",
-   "statut": "incarne",
-   "viewer": "Ange_agent"
+   "statut": "absent",
+   "viewer": null
   },
   {
    "nom": "Ursula",
@@ -395,102 +396,101 @@
    "viewer": null
   }
  ],
- "viewers": {
-  "luinil_lunelys": {
-   "pseudo": "Luinil_lunelys",
-   "perso": "Mu",
-   "mort": true,
-   "portrait": "portraits/mu.webp"
+ "viewers": {},
+ "kh": {
+  "membres": {
+   "xemnas": {
+    "nom": "Xemnas",
+    "romain": "I",
+    "couleur": "#9aa3b5",
+    "portrait": "portraits_kh/xemnas.webp",
+    "image": true
+   },
+   "xigbar": {
+    "nom": "Xigbar",
+    "romain": "II",
+    "couleur": "#a855f7",
+    "portrait": "portraits_kh/xigbar.webp",
+    "image": true
+   },
+   "xaldin": {
+    "nom": "Xaldin",
+    "romain": "III",
+    "couleur": "#22c7a9",
+    "portrait": "portraits_kh/xaldin.webp",
+    "image": true
+   },
+   "vexen": {
+    "nom": "Vexen",
+    "romain": "IV",
+    "couleur": "#b8f1ff",
+    "portrait": "portraits_kh/vexen.webp",
+    "image": true
+   },
+   "lexaeus": {
+    "nom": "Lexaeus",
+    "romain": "V",
+    "couleur": "#c98a5a",
+    "portrait": "portraits_kh/lexaeus.webp",
+    "image": true
+   },
+   "zexion": {
+    "nom": "Zexion",
+    "romain": "VI",
+    "couleur": "#6a5cff",
+    "portrait": "portraits_kh/zexion.webp",
+    "image": true
+   },
+   "saix": {
+    "nom": "Saïx",
+    "romain": "VII",
+    "couleur": "#2e7bff",
+    "portrait": "portraits_kh/saix.webp",
+    "image": true
+   },
+   "axel": {
+    "nom": "Axel",
+    "romain": "VIII",
+    "couleur": "#ff3b30",
+    "portrait": "portraits_kh/axel.webp",
+    "image": true
+   },
+   "demyx": {
+    "nom": "Demyx",
+    "romain": "IX",
+    "couleur": "#1fb6ff",
+    "portrait": "portraits_kh/demyx.webp",
+    "image": true
+   },
+   "luxord": {
+    "nom": "Luxord",
+    "romain": "X",
+    "couleur": "#e0a63a",
+    "portrait": "portraits_kh/luxord.webp",
+    "image": true
+   },
+   "marluxia": {
+    "nom": "Marluxia",
+    "romain": "XI",
+    "couleur": "#ff8fc7",
+    "portrait": "portraits_kh/marluxia.webp",
+    "image": true
+   },
+   "larxene": {
+    "nom": "Larxene",
+    "romain": "XII",
+    "couleur": "#f4ff52",
+    "portrait": "portraits_kh/larxene.webp",
+    "image": true
+   },
+   "roxas": {
+    "nom": "Roxas",
+    "romain": "XIII",
+    "couleur": "#f2f2f2",
+    "portrait": "portraits_kh/roxas.webp",
+    "image": true
+   }
   },
-  "celine_bucky": {
-   "pseudo": "celine_bucky",
-   "perso": "Sirocco",
-   "mort": false,
-   "portrait": "portraits/sirocco.webp"
-  },
-  "josindar": {
-   "pseudo": "Josindar",
-   "perso": "Catania",
-   "mort": false,
-   "portrait": "portraits/catania.webp"
-  },
-  "hresvelg_endless": {
-   "pseudo": "Hresvelg_Endless",
-   "perso": "Olympia",
-   "mort": true,
-   "portrait": "portraits/olympia.webp"
-  },
-  "yoshiland24": {
-   "pseudo": "Yoshiland24",
-   "perso": "Buccar",
-   "mort": false,
-   "portrait": "portraits/buccar.webp"
-  },
-  "mymyl": {
-   "pseudo": "Mymyl",
-   "perso": "Io",
-   "mort": false,
-   "portrait": "portraits/io.webp"
-  },
-  "darkmika04": {
-   "pseudo": "darkmika04",
-   "perso": "Mikaela",
-   "mort": false,
-   "portrait": "portraits/mikaela.webp"
-  },
-  "papy_canette": {
-   "pseudo": "Papy_Canette",
-   "perso": "Jasmine",
-   "mort": false,
-   "portrait": "portraits/jasmine.webp"
-  },
-  "illomega": {
-   "pseudo": "illomega",
-   "perso": "Lilian",
-   "mort": false,
-   "portrait": "portraits/lilian.webp"
-  },
-  "vaarpen": {
-   "pseudo": "Vaarpen",
-   "perso": "Esmeralda",
-   "mort": false,
-   "portrait": "portraits/esmeralda.webp"
-  },
-  "nyounek0": {
-   "pseudo": "Nyounek0",
-   "perso": "Alexandra",
-   "mort": false,
-   "portrait": "portraits/alexandra.webp"
-  },
-  "ange_agent": {
-   "pseudo": "Ange_agent",
-   "perso": "Ultand",
-   "mort": false,
-   "portrait": "portraits/ultand.webp"
-  },
-  "mots_maux": {
-   "pseudo": "mots_maux",
-   "perso": "Noctula",
-   "mort": false,
-   "portrait": "portraits/noctula.webp"
-  },
-  "hakayami": {
-   "pseudo": "Hakayami",
-   "perso": "Tialla",
-   "mort": false,
-   "portrait": "portraits/tialla.webp"
-  },
-  "les_fantasy_du_crochet": {
-   "pseudo": "les_fantasy_du_crochet",
-   "perso": "Sofia",
-   "mort": false,
-   "portrait": "portraits/sofia.webp"
-  },
-  "florianpsy": {
-   "pseudo": "FlorianPsy",
-   "perso": "Fianna",
-   "mort": true,
-   "portrait": "portraits/fianna.webp"
-  }
+  "viewers": {}
  }
 }
