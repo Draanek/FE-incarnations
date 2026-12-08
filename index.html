@@ -33,7 +33,7 @@
   .page { max-width: 1180px; margin: 0 auto; padding: 32px 20px 60px; }
 
   /* ---------- En-tête ---------- */
-  header { margin-bottom: 30px; }
+  header { margin-bottom: 30px; text-align: center; }
   h1 {
     display: inline-block;
     margin: 0;
@@ -47,7 +47,7 @@
   .etiquette {
     display: inline-block;
     max-width: calc(100% - 16px);
-    margin: 14px 0 0 10px;
+    margin: 14px 5px 0;
     padding: 2px 14px;
     font: 400 clamp(15px, 2.4vw, 20px)/1.4 "Anton", Impact, sans-serif;
     letter-spacing: 1px;
@@ -60,19 +60,19 @@
   }
   .etiquette.partie { background: var(--or); box-shadow: 5px 4px 0 var(--bleu); }
   .etiquette.partie[hidden] { display: none; }
-  .intro { margin: 18px 0 0; max-width: 760px; font-size: 18px; }
+  .intro { margin: 18px auto 0; max-width: 760px; font-size: 18px; }
   .intro strong { color: #fff; }
   .slogan { margin: 34px 0 0; text-align: center; }
   .slogan p {
     display: inline-block; margin: 0;
     padding: 8px 30px 10px;
-    font: 700 clamp(22px, 4vw, 34px)/1.25 "Cinzel", Georgia, serif;
+    font: 700 clamp(17px, 3vw, 26px)/1.25 "Cinzel", Georgia, serif;
     color: #fff;
     background: var(--noir);
     clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 16px 100%);
     filter: drop-shadow(7px 6px 0 var(--violet));
   }
-  .slogan sup { font-size: .6em; color: var(--bleu); }
+  h1 sup { font-size: .45em; color: var(--bleu); }
   .asterisque { margin: 14px auto 0; max-width: 620px; font-size: 13px; font-style: italic; color: var(--doux); }
 
   /* ---------- Démonstration animée ---------- */
@@ -280,15 +280,15 @@
 <body>
 <div class="page">
   <header>
-    <h1>Choisis ton Perso</h1><br>
+    <h1>Choisis ton Perso<sup>*</sup></h1><br>
     <span class="etiquette">Fire Emblem : Fortune's Weave · mort définitive</span>
     <span class="etiquette partie" id="partie" hidden></span>
     <p class="intro">Sur mon stream, chaque <strong>Draaminou</strong> peut <strong>Incarner</strong> un personnage
       de FE. Je joue avec la <strong>mort Définitive</strong>, donc ça rajoute de la tension !</p>
+    <div class="asterisque">* Draanek ne peut pas être tenu responsable en cas de missplay.
+      Draanek est un peu naze... parfois.</div>
     <div class="slogan">
-      <p>Choisis judicieusement ton perso<sup>*</sup></p>
-      <div class="asterisque">* Draanek ne peut pas être tenu responsable en cas de missplay.
-        Draanek est un peu naze... parfois.</div>
+      <p>Pour incarner un perso, suis les étapes <span style="white-space: nowrap">ci-dessous</span></p>
     </div>
   </header>
 
@@ -471,10 +471,12 @@
   document.getElementById("recherche").addEventListener("input", e => { etat.recherche = e.target.value; afficher(); });
 
   // ------------------------------------------------------------------ démo animée
-  // Choisir Leda, taper son nom, l'incarner ; elle tombe ; on rechoisit (une fois) Cai.
+  // Choisir Sirocco, taper son nom, l'incarner ; il tombe ; on rechoisit (une fois) Mu.
+  // Quatre persos de la Partie 1 (pas les seigneurs) : deux de chaque route.
+  const DEMO_PREMIER = "Sirocco", DEMO_SECOND = "Mu";
   const demo = {
     prefixe: "!FE_",
-    noms: ["Cai", "Dietrich", "Theodora", "Leda"],
+    noms: ["Lilian", "Tobias", "Sirocco", "Mu"],
     cartes: {},
     tape: document.getElementById("demo-tape"),
     legende: document.getElementById("demo-legende"),
@@ -499,24 +501,24 @@
     demo.minuteurs.forEach(clearTimeout); demo.minuteurs = [];
     Object.values(demo.cartes).forEach(c => c.classList.remove("vise", "a-toi", "tombe"));
     demo.tape.textContent = "";
-    const leda = demo.cartes.Leda, cai = demo.cartes.Cai;
+    const premier = demo.cartes[DEMO_PREMIER], second = demo.cartes[DEMO_SECOND];
 
     legende(1, "Choisis un perso libre");
-    plus_tard(700, () => leda.classList.add("vise"));
+    plus_tard(700, () => premier.classList.add("vise"));
     plus_tard(2000, () => legende(2, "Tape son nom dans le tchat"));
-    let t = taper(demo.prefixe + "demande Leda", 2300);
-    plus_tard(t + 500, () => { leda.classList.remove("vise"); leda.classList.add("a-toi"); legende(3, "Tu l'incarnes pour toute la partie !"); });
-    plus_tard(t + 3000, () => { leda.classList.add("tombe"); legende(4, "Ton perso tombe au combat…"); });
-    plus_tard(t + 5400, () => { legende(5, "Tu peux rechoisir <em>une seule fois</em>"); cai.classList.add("vise"); });
-    const t2 = taper(demo.prefixe + "demande Cai", t + 6200);
-    plus_tard(t2 + 500, () => { cai.classList.remove("vise"); cai.classList.add("a-toi"); });
+    let t = taper(demo.prefixe + "demande " + DEMO_PREMIER, 2300);
+    plus_tard(t + 500, () => { premier.classList.remove("vise"); premier.classList.add("a-toi"); legende(3, "Tu l'incarnes pour toute la partie !"); });
+    plus_tard(t + 3000, () => { premier.classList.add("tombe"); legende(4, "Ton perso tombe au combat…"); });
+    plus_tard(t + 5400, () => { legende(5, "Tu peux rechoisir <em>une seule fois</em>"); second.classList.add("vise"); });
+    const t2 = taper(demo.prefixe + "demande " + DEMO_SECOND, t + 6200);
+    plus_tard(t2 + 500, () => { second.classList.remove("vise"); second.classList.add("a-toi"); });
     plus_tard(t2 + 4200, scenario);
   }
 
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     // Sans animation : on montre directement le résultat
-    demo.cartes.Leda.classList.add("a-toi", "tombe"); demo.cartes.Cai.classList.add("a-toi");
-    demo.tape.textContent = "!FE_demande Cai";
+    demo.cartes[DEMO_PREMIER].classList.add("a-toi", "tombe"); demo.cartes[DEMO_SECOND].classList.add("a-toi");
+    demo.tape.textContent = "!FE_demande " + DEMO_SECOND;
     legende("★", "Choisis, incarne… et si ton perso tombe, rechoisis <em>une seule fois</em>");
   } else {
     scenario();
