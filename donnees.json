@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T17:02:26+01:00",
+ "maj": "2026-12-09T17:07:41+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -201,8 +201,8 @@
   {
    "nom": "Lilian",
    "portrait": "portraits/lilian.webp",
-   "statut": "absent",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "illomega"
   },
   {
    "nom": "Loretta",
@@ -397,7 +397,14 @@
    "viewer": null
   }
  ],
- "viewers": {},
+ "viewers": {
+  "illomega": {
+   "pseudo": "illomega",
+   "perso": "Lilian",
+   "mort": false,
+   "portrait": "portraits/lilian.webp"
+  }
+ },
  "kh": {
   "membres": {
    "xemnas": {
