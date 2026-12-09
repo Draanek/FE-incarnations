@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T19:04:24+01:00",
+ "maj": "2026-12-09T19:04:45+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -381,8 +381,8 @@
   {
    "nom": "Ursula",
    "portrait": "portraits/ursula.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "Shiin_Ae"
   },
   {
    "nom": "Yang Jie",
@@ -451,6 +451,12 @@
    "perso": "Sofia",
    "mort": false,
    "portrait": "portraits/sofia.webp"
+  },
+  "shiin_ae": {
+   "pseudo": "Shiin_Ae",
+   "perso": "Ursula",
+   "mort": false,
+   "portrait": "portraits/ursula.webp"
   }
  },
  "kh": {
