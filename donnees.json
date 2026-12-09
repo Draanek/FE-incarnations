@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-09T00:45:34+01:00",
+ "maj": "2026-12-09T13:28:52+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
- "mode_tchat": "fe",
- "badges_actifs": true,
+ "mode_tchat": "kh",
+ "badges_actifs": false,
  "personnages": [
   {
    "nom": "Alexandra",
@@ -492,6 +492,7 @@
     "image": true
    }
   },
-  "viewers": {}
+  "viewers": {},
+  "animations": true
  }
 }
