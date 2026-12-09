@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T17:12:12+01:00",
+ "maj": "2026-12-09T17:12:29+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -523,6 +523,10 @@
    "luinil_lunelys": {
     "pseudo": "Luinil_lunelys",
     "membre": "axel"
+   },
+   "josindar": {
+    "pseudo": "Josindar",
+    "membre": "xaldin"
    }
   },
   "animations": true
