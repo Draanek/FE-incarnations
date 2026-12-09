@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T18:50:08+01:00",
+ "maj": "2026-12-09T19:01:13+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -219,7 +219,7 @@
   {
    "nom": "Lysander",
    "portrait": "portraits/lysander.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
