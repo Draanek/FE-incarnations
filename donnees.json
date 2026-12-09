@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T19:01:22+01:00",
+ "maj": "2026-12-09T19:01:52+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -363,8 +363,8 @@
   {
    "nom": "Tobias",
    "portrait": "portraits/tobias.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "Yoshiland24"
   },
   {
    "nom": "Troy",
@@ -427,6 +427,12 @@
    "perso": "Lysander",
    "mort": false,
    "portrait": "portraits/lysander.webp"
+  },
+  "yoshiland24": {
+   "pseudo": "Yoshiland24",
+   "perso": "Tobias",
+   "mort": false,
+   "portrait": "portraits/tobias.webp"
   }
  },
  "kh": {
