@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T21:40:06+01:00",
+ "maj": "2026-12-09T21:41:32+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -273,7 +273,7 @@
   {
    "nom": "Nydine",
    "portrait": "portraits/nydine.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
