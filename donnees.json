@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T17:32:52+01:00",
+ "maj": "2026-12-09T18:10:45+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -45,7 +45,7 @@
   {
    "nom": "Bonaventure",
    "portrait": "portraits/bonaventure.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
@@ -363,7 +363,7 @@
   {
    "nom": "Tobias",
    "portrait": "portraits/tobias.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
