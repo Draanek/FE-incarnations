@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T19:02:19+01:00",
+ "maj": "2026-12-09T19:02:51+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -63,8 +63,8 @@
   {
    "nom": "Catania",
    "portrait": "portraits/catania.webp",
-   "statut": "absent",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "Josindar"
   },
   {
    "nom": "Centurio",
@@ -439,6 +439,12 @@
    "perso": "Nezha",
    "mort": false,
    "portrait": "portraits/nezha.webp"
+  },
+  "josindar": {
+   "pseudo": "Josindar",
+   "perso": "Catania",
+   "mort": false,
+   "portrait": "portraits/catania.webp"
   }
  },
  "kh": {
