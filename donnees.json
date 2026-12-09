@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T17:11:46+01:00",
+ "maj": "2026-12-09T17:12:12+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -519,6 +519,10 @@
    "darkmika04": {
     "pseudo": "darkmika04",
     "membre": "roxas"
+   },
+   "luinil_lunelys": {
+    "pseudo": "Luinil_lunelys",
+    "membre": "axel"
    }
   },
   "animations": true
