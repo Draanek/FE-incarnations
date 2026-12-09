@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T19:01:52+01:00",
+ "maj": "2026-12-09T19:02:09+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -249,7 +249,7 @@
   {
    "nom": "Nezha",
    "portrait": "portraits/nezha.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
