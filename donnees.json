@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T13:28:52+01:00",
+ "maj": "2026-12-09T17:02:26+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -492,7 +492,12 @@
     "image": true
    }
   },
-  "viewers": {},
+  "viewers": {
+   "vaarpen": {
+    "pseudo": "Vaarpen",
+    "membre": "larxene"
+   }
+  },
   "animations": true
  }
 }
