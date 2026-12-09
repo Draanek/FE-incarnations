@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T18:10:45+01:00",
+ "maj": "2026-12-09T18:50:08+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -45,8 +45,8 @@
   {
    "nom": "Bonaventure",
    "portrait": "portraits/bonaventure.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "fozan89"
   },
   {
    "nom": "Buccar",
@@ -415,6 +415,12 @@
    "perso": "Sirocco",
    "mort": false,
    "portrait": "portraits/sirocco.webp"
+  },
+  "fozan89": {
+   "pseudo": "fozan89",
+   "perso": "Bonaventure",
+   "mort": false,
+   "portrait": "portraits/bonaventure.webp"
   }
  },
  "kh": {
