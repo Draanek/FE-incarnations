@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T17:11:27+01:00",
+ "maj": "2026-12-09T17:11:46+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -321,8 +321,8 @@
   {
    "nom": "Sirocco",
    "portrait": "portraits/sirocco.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "celine_bucky"
   },
   {
    "nom": "Smyrnos",
@@ -409,6 +409,12 @@
    "perso": "Esmeralda",
    "mort": false,
    "portrait": "portraits/esmeralda.webp"
+  },
+  "celine_bucky": {
+   "pseudo": "celine_bucky",
+   "perso": "Sirocco",
+   "mort": false,
+   "portrait": "portraits/sirocco.webp"
   }
  },
  "kh": {
@@ -509,6 +515,10 @@
    "vaarpen": {
     "pseudo": "Vaarpen",
     "membre": "marluxia"
+   },
+   "darkmika04": {
+    "pseudo": "darkmika04",
+    "membre": "roxas"
    }
   },
   "animations": true
