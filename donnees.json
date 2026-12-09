@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T17:29:20+01:00",
+ "maj": "2026-12-09T17:29:32+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -539,6 +539,10 @@
    "shiin_ae": {
     "pseudo": "Shiin_Ae",
     "membre": "axel"
+   },
+   "les_fantasy_du_crochet": {
+    "pseudo": "les_fantasy_du_crochet",
+    "membre": "luxord"
    }
   },
   "animations": true
