@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T17:12:29+01:00",
+ "maj": "2026-12-09T17:12:56+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -527,6 +527,10 @@
    "josindar": {
     "pseudo": "Josindar",
     "membre": "xaldin"
+   },
+   "illomega": {
+    "pseudo": "illomega",
+    "membre": "roxas"
    }
   },
   "animations": true
