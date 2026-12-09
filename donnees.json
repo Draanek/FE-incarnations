@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T21:41:32+01:00",
+ "maj": "2026-12-09T21:41:49+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -81,7 +81,7 @@
   {
    "nom": "Dadao",
    "portrait": "portraits/dadao.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
@@ -273,8 +273,8 @@
   {
    "nom": "Nydine",
    "portrait": "portraits/nydine.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "mots_maux"
   },
   {
    "nom": "Olympia",
@@ -463,6 +463,12 @@
    "perso": "Tialla",
    "mort": false,
    "portrait": "portraits/tialla.webp"
+  },
+  "mots_maux": {
+   "pseudo": "mots_maux",
+   "perso": "Nydine",
+   "mort": false,
+   "portrait": "portraits/nydine.webp"
   }
  },
  "kh": {
