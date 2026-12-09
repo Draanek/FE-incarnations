@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T19:01:13+01:00",
+ "maj": "2026-12-09T19:01:22+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -219,8 +219,8 @@
   {
    "nom": "Lysander",
    "portrait": "portraits/lysander.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "yvald67"
   },
   {
    "nom": "Majide",
@@ -421,6 +421,12 @@
    "perso": "Bonaventure",
    "mort": false,
    "portrait": "portraits/bonaventure.webp"
+  },
+  "yvald67": {
+   "pseudo": "yvald67",
+   "perso": "Lysander",
+   "mort": false,
+   "portrait": "portraits/lysander.webp"
   }
  },
  "kh": {
