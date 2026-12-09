@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T19:03:38+01:00",
+ "maj": "2026-12-09T19:03:51+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -333,8 +333,8 @@
   {
    "nom": "Sofia",
    "portrait": "portraits/sofia.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "Luinil_lunelys"
   },
   {
    "nom": "Tahonia",
@@ -445,6 +445,12 @@
    "perso": "Catania",
    "mort": false,
    "portrait": "portraits/catania.webp"
+  },
+  "luinil_lunelys": {
+   "pseudo": "Luinil_lunelys",
+   "perso": "Sofia",
+   "mort": false,
+   "portrait": "portraits/sofia.webp"
   }
  },
  "kh": {
