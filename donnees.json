@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T20:42:49+01:00",
+ "maj": "2026-12-10T20:53:57+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -659,6 +659,10 @@
    "oboronyon": {
     "pseudo": "Oboronyon",
     "membre": "roxas"
+   },
+   "thanna93": {
+    "pseudo": "thanna93",
+    "membre": "zexion"
    }
   },
   "animations": true
