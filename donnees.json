@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T18:20:20+01:00",
+ "maj": "2026-12-10T18:20:46+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -623,6 +623,10 @@
    "prideros": {
     "pseudo": "Prideros",
     "membre": "axel"
+   },
+   "moonteg": {
+    "pseudo": "Moonteg",
+    "membre": "xigbar"
    }
   },
   "animations": true
