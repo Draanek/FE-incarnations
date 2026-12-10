@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T17:45:41+01:00",
+ "maj": "2026-12-10T17:53:51+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -607,6 +607,10 @@
    "celine_bucky": {
     "pseudo": "celine_bucky",
     "membre": "xemnas"
+   },
+   "zerless": {
+    "pseudo": "Zerless",
+    "membre": "xigbar"
    }
   },
   "animations": true
