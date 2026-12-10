@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T18:38:29+01:00",
+ "maj": "2026-12-10T18:38:54+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -635,6 +635,10 @@
    "yoshiland24": {
     "pseudo": "Yoshiland24",
     "membre": "roxas"
+   },
+   "atanor83": {
+    "pseudo": "Atanor83",
+    "membre": "axel"
    }
   },
   "animations": true
