@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T18:39:23+01:00",
+ "maj": "2026-12-10T18:42:58+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -643,6 +643,10 @@
    "xantoom42": {
     "pseudo": "Xantoom42",
     "membre": "xigbar"
+   },
+   "charles_bad": {
+    "pseudo": "charles_bad",
+    "membre": "axel"
    }
   },
   "animations": true
