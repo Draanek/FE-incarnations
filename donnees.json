@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T17:53:51+01:00",
+ "maj": "2026-12-10T17:54:37+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -611,6 +611,10 @@
    "zerless": {
     "pseudo": "Zerless",
     "membre": "xigbar"
+   },
+   "lauriam_xi": {
+    "pseudo": "Lauriam_XI",
+    "membre": "marluxia"
    }
   },
   "animations": true
