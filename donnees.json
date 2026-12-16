@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T18:22:59+01:00",
+ "maj": "2026-12-16T20:30:40+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -291,7 +291,7 @@
   {
    "nom": "Peppe",
    "portrait": "portraits/peppe.webp",
-   "statut": "absent",
+   "statut": "libre",
    "viewer": null
   },
   {
