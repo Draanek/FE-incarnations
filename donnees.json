@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T20:30:40+01:00",
+ "maj": "2026-12-16T20:30:52+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -291,8 +291,8 @@
   {
    "nom": "Peppe",
    "portrait": "portraits/peppe.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "darkmika04"
   },
   {
    "nom": "Peter",
@@ -475,6 +475,12 @@
    "perso": "Dadao",
    "mort": false,
    "portrait": "portraits/dadao.webp"
+  },
+  "darkmika04": {
+   "pseudo": "darkmika04",
+   "perso": "Peppe",
+   "mort": false,
+   "portrait": "portraits/peppe.webp"
   }
  },
  "kh": {
