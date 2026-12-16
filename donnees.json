@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T22:56:49+01:00",
+ "maj": "2026-12-16T22:59:59+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -261,8 +261,8 @@
   {
    "nom": "Noctula",
    "portrait": "portraits/noctula.webp",
-   "statut": "libre",
-   "viewer": null
+   "statut": "incarne",
+   "viewer": "les_fantasy_du_crochet"
   },
   {
    "nom": "Nuzzuo",
@@ -481,6 +481,12 @@
    "perso": "Peppe",
    "mort": false,
    "portrait": "portraits/peppe.webp"
+  },
+  "les_fantasy_du_crochet": {
+   "pseudo": "les_fantasy_du_crochet",
+   "perso": "Noctula",
+   "mort": false,
+   "portrait": "portraits/noctula.webp"
   }
  },
  "kh": {
