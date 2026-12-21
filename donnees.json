@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T21:11:03+01:00",
+ "maj": "2026-12-21T23:25:33+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -682,6 +682,10 @@
    },
    "mots_maux": {
     "pseudo": "mots_maux",
+    "membre": "marluxia"
+   },
+   "rofix_33": {
+    "pseudo": "Rofix_33",
     "membre": "marluxia"
    }
   },
