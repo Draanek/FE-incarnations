@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T23:25:33+01:00",
+ "maj": "2026-12-21T23:26:47+01:00",
  "chaine": "draanek_tv",
  "prefixe": "!FE_",
  "partie": "Théodora",
@@ -687,6 +687,10 @@
    "rofix_33": {
     "pseudo": "Rofix_33",
     "membre": "marluxia"
+   },
+   "warrior_eric": {
+    "pseudo": "Warrior_Eric",
+    "membre": "roxas"
    }
   },
   "animations": true
